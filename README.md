@@ -1,4 +1,3 @@
-# Faculty-portfolio
 # Shamila Farha S V – Faculty Portfolio
 
 Portfolio of Shamila Farha S V, Assistant Professor (BCA) and M.Sc. Computer Science (AI & ML) graduate.
